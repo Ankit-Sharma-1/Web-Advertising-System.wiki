@@ -3,6 +3,7 @@ Welcome to the Web-Advertising-System wiki!
 I have selected the application of web advertising system that benefits from a database and built a database application from start to finish.
 
 _**Philosophy**_
+
 Building a full database application from scratch allows you to control the process; instead of having the pieces decided for you, you must make all of the decisions by yourself. Part of this process is that you will see how design decisions made at the beginning will affect your final project.
 
 _**Goals**_
